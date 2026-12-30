@@ -19,25 +19,16 @@ Jalon range tout au même endroit et indique chaque jour la première chose à f
 
 ## L'application en images
 
-### 1. L'accueil dit par quoi commencer
+### 1. Une relance faite, un entretien à préparer
 
-Le sentier montre le chemin parcouru. En dessous viennent l'action la plus urgente, le programme et le calendrier.
+L'accueil dit par quoi commencer. Les relances sont calculées à partir de ce qui s'est déjà passé. Le récap d'un entretien réunit le rendez-vous, le poste et les échanges passés.
 
-<img width="100%" alt="La page d'accueil : le sentier, les sites d'offres, la première chose à faire, le programme, le pense-bête et le calendrier" src="docs/images/capture-accueil.png" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/capture-accueil.png" />
+  <img width="100%" alt="Démonstration : une relance est notée depuis l'accueil, puis la liste des candidatures mène à une fiche et au récap de l'entretien." src="docs/images/demo.webp" />
+</picture>
 
-### 2. Chaque candidature montre où elle en est
-
-Les relances sont calculées à partir de ce qui s'est déjà passé. Leur nombre et leur délai se règlent.
-
-<img width="100%" alt="La liste des candidatures, avec les étapes, le statut et la prochaine action de chacune" src="docs/images/capture-candidatures.png" />
-
-### 3. Un entretien se prépare sur une seule page
-
-Le récap réunit le rendez-vous, le poste, les échanges passés et les questions liées aux compétences demandées.
-
-<img width="100%" alt="Le récap d'un entretien, avec les informations pratiques et les compétences à préparer" src="docs/images/capture-recap.png" />
-
-### 4. Le soir, l'écran s'assombrit
+### 2. Le soir, l'écran s'assombrit
 
 Les couleurs suivent le réglage de Windows, ou le choix de la personne.
 
